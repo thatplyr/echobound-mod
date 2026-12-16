@@ -2,29 +2,29 @@
 ## Full Foundation — Minecraft Java Edition
 
 ## ***Table of contents***
- ## INSTALLATION 
- ## FIRST-TIME PLAY
- ## WORLD MEMORY AND STAGES
- ## AUTOMATIC BIOME DISCOVERIES
- ## AMBIENT WORLD EVENTS
- ## LIVING NATURE
- ## QUEST: THE FIRST ECHO
- ## ARTIFACTS
- ## ECHO CREATURES
- ## ANCIENT BOSS: GUARDIAN OF FORGOTTEN TIME
- ## VILLAGE MEMORIES
- ## FORGOTTEN CIVILIZATION AND MEMORY ARCHIVE
- ## FORGOTTEN REALM
- ## PLAYER INTERFACE
- ## ADMIN AND TEST COMMANDS
- ## MULTIPLAYER
- ## TROUBLESHOOTING
+ **- [INSTALLATION](#installation)**
+ **- [FIRST-TIME PLAY](#first-time-play)**
+ **- [WORLD MEMORY AND STAGES](#world-memory-and-stages)**
+ **- [AUTOMATIC BIOME DISCOVERIES](#automatic-biome-discoveries)**
+ **- [AMBIENT WORLD EVENTS](#ambient-world-events)**
+ **- [LIVING NATURE](#living-nature)**
+ **- [QUEST: THE FIRST ECHO](#quest-the-first-echo)**
+ **- [ARTIFACTS](#artifacts)**
+ **- [ECHO CREATURES](#echo-creatures)**
+ **- [ANCIENT BOSS: GUARDIAN OF FORGOTTEN TIME](#ancient-boss-guardian-of-forgotten-time)**
+ **- [VILLAGE MEMORIES](#village-memories)**
+ **- [FORGOTTEN CIVILIZATION AND MEMORY ARCHIVE](#forgotten-civilization-and-memory-archive)**
+ **- [FORGOTTEN REALM](#forgotten-realm)**
+ **- [PLAYER INTERFACE](#player-interface)**
+ **- [ADMIN AND TEST COMMANDS](#admin-and-test-commands)**
+ **- [MULTIPLAYER](#multiplayer)**
+ **- [TROUBLESHOOTING](#troubleshooting)**
 
------------------------------------------------------------------------------------------------------------------------------------------
+**————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————**
 
 ECHOBOUND turns exploration into a persistent progression adventure. The world records biome discoveries, responds with ambient events, rewards exploration, and unlocks increasingly powerful stages, artifacts, quests, and encounters.
 
------------------------------------------------------------------------------------------------------------------------------------------
+**————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————**
 
 ## INSTALLATION
 
