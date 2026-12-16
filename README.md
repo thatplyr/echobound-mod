@@ -1,5 +1,10 @@
 # ECHOBOUND: THE LIVING WORLD
-## Full Release Foundation — Minecraft Java Edition
+## Full Foundation — Minecraft Java Edition
+
+## ***Table of contents***
+ ## INSTALLATION, ## FIRST-TIME PLAY, ## WORLD MEMORY AND STAGES, ## AUTOMATIC BIOME DISCOVERIES, ## AMBIENT WORLD EVENTS, ## LIVING NATURE, ## QUEST: THE FIRST ECHO, ## ARTIFACTS, ## ECHO CREATURES, ## ANCIENT BOSS: GUARDIAN OF FORGOTTEN TIME, ## VILLAGE MEMORIES, ## FORGOTTEN CIVILIZATION AND MEMORY ARCHIVE, ## FORGOTTEN REALM, ## PLAYER INTERFACE, ## ADMIN AND TEST COMMANDS, ## MULTIPLAYER, ## TROUBLESHOOTING
+
+-----------------------------------------------------------------------------------------------------------------------------------------
 
 ECHOBOUND turns exploration into a persistent progression adventure. The world records biome discoveries, responds with ambient events, rewards exploration, and unlocks increasingly powerful stages, artifacts, quests, and encounters.
 
