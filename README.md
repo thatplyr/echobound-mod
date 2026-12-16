@@ -2,7 +2,7 @@
 ## Full Foundation — Minecraft Java Edition
 
 ## ***Table of contents***
- **- [INSTALLATION](#installation)**
+ **[INSTALLATION](#installation)**
  **- [FIRST-TIME PLAY](#first-time-play)**
  **- [WORLD MEMORY AND STAGES](#world-memory-and-stages)**
  **- [AUTOMATIC BIOME DISCOVERIES](#automatic-biome-discoveries)**
