@@ -1,5 +1,5 @@
 # ECHOBOUND FULL RELEASE MODULE INDEX
-**• Core / Player Controller**
+**Core / Player Controller**
 **• Memory and Five-Stage Progression**
 **• Automatic Biome Discoveries**
 **• Manual Structure and Village Discoveries**
